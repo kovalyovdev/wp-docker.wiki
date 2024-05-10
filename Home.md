@@ -1,7 +1,7 @@
 Wordpress & Docker
 С помощью этого файла и докера можно быстро установить WordPress на свой компьютер с помощью одной команды. Создайте файл "docker-compose.yaml" и вставьте код ниже. Сам файл запускается вот такой командой:
 
-$ docker-compose up -d
+`$ docker-compose up -d
 
 # To Tear Down
 $ docker-compose down --volumes
@@ -52,4 +52,4 @@ services:
 networks:
   wpsite:
 volumes:
-  db_data:
+  db_data:`
